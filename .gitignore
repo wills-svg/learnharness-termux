@@ -1,0 +1,8 @@
+node_modules/
+.next/
+*.apk
+*.zip
+*.key
+auth.json
+data/
+.DS_Store
